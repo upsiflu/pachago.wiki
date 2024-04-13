@@ -10,7 +10,18 @@
 #### IDE
 
 ```shell
-sudo curl -L https://raw.githubusercontent.com/nhost/cli/main/get.sh | bash```
+sudo curl -L https://raw.githubusercontent.com/nhost/cli/main/get.sh | bash
+nhost config pull
+```
 
-https://docs.nhost.io/development/cli/getting-started#updating-the-nhost-cli
+- Select Github auth method -> xdg-open not available in remote container (github codespace)
+- Select PAT method, create PAT in nhost user profile, enter PAT
+- If you enter wrong PAT, you are stuck. No way to re-enter it. In that case, `nhost login` and then repeat `nhost config pull`
+
+The config and .secrets are written. The secrets are excluded from git.
+
+
+
+
+
 
