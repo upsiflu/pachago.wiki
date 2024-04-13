@@ -20,6 +20,24 @@ nhost config pull
 
 The config and .secrets are written. The secrets are excluded from git.
 
+- `$ npm install --save-dev @dillonkearns/elm-graphql`
+
+#### Create Backend
+
+https://hasura.io/learn/graphql/hasura/introduction/
+
+https://hasura.io/docs/latest/hasura-cli/quickstart/
+
+`curl -L https://github.com/hasura/graphql-engine/raw/stable/cli/get.sh | bash`
+
+`hasura init .`
+
+#### Create Frontend
+
+
+- `$ npm install --save-dev @dillonkearns/elm-graphql`
+
+
 
 
 
