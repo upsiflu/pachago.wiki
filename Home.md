@@ -8,3 +8,4 @@
 
 [[Choices]]
 
+- [x] Prepare an example database hosted on appwrite -> https://appwrite.io/docs/references/cloud/client-graphql/databases
