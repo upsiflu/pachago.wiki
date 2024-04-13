@@ -8,4 +8,7 @@
 
 [[Choices]]
 
-- [x] Prepare an example database hosted on appwrite -> https://appwrite.io/docs/references/cloud/client-graphql/databases
+- [x] Prepare an example database hosted on Appwrite
+- [ ] Run the elm-pages GraphQL example on a Cloudflare instance Pages worker
+- [ ] In a new Cloudflare Worker, install the Appwrite Server SDK
+- [ ] Switch from Swapi to Patcha: [Appwrite Server GraphQL SDK Docs](https://appwrite.io/docs/references/cloud/server-graphql/databases)
