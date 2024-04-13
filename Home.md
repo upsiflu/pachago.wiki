@@ -11,6 +11,7 @@
 - [x] Prepare an example database hosted on Appwrite
 - [ ] Run the elm-pages GraphQL example on a Cloudflare instance Pages worker
   - [ ] Add the elm-pages example with graphql to pachago
+
     > a. Smoothies
     > b. Pokedex (Fauna)
     > c. Trails (Hasura)
