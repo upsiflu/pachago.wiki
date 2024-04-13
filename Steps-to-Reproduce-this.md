@@ -62,9 +62,12 @@ https://hasura.io/learn/graphql/elm-graphql/introduction/
 
 
 For posterity, here is the precious content of README:
+
+------
+
 ### Backend
 
-1. Install nhost
+1. Install the nhost CLI
 
 ```shell
 sudo curl -L https://raw.githubusercontent.com/nhost/cli/main/get.sh | bash
@@ -80,11 +83,17 @@ nhost config pull
 
 The config and .secrets are written. The secrets are excluded from git.
 
-- [optional] Now you can launch a local nhost instance on your development computer. This is safer than connecting with the production backend because you can't break things. Unfortunately this doesn't work in a remote container because it tries to write files outside the repository.
+> [!TIP]
+> - [optional] Now you can launch a local nhost instance on your development computer with `nhost up`. This is safer than connecting with the production backend because you can't break things. Unfortunately this doesn't work in a remote container because it tries to write files outside the repository.
+
+2. Install the Hasura CLI
 
 ```shell
-nhost up
+curl -L https://github.com/hasura/graphql-engine/raw/stable/cli/get.sh | bash
 ```
 
+3. Start Hasura
 
-
+```shell
+hasura console
+```
