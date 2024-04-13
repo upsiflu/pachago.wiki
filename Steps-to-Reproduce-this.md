@@ -32,6 +32,18 @@ https://hasura.io/docs/latest/hasura-cli/quickstart/
 
 `hasura init .`
 
+`hasura console`
+
+-> ERRO: connectomg tp graphql-engine server failes
+
+possible reasons:(1) wrong root endpoint (2) endpoint must be hasura, not graphql api (3) server not running (4) admin secret incorrect or not set
+
+Ignoring all that stuff for now, we'll go with the online version of hasura and not bother with making a local docker container of it.
+
+https://hasura.io/learn/graphql/elm-graphql/introduction/
+
+
+
 #### Create Frontend
 
 
