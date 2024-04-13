@@ -10,5 +10,7 @@
 
 - [x] Prepare an example database hosted on Appwrite
 - [ ] Run the elm-pages GraphQL example on a Cloudflare instance Pages worker
+  - [ ] Add the elm-pages example with graphql to pachago
+  - [ ] Follow [the Cloudflare Vite documentation](https://developers.cloudflare.com/pages/framework-guides/deploy-a-vite3-project/) to deploy
 - [ ] In a new Cloudflare Worker, install the Appwrite Server SDK
 - [ ] Switch from Swapi to Patcha: [Appwrite Server GraphQL SDK Docs](https://appwrite.io/docs/references/cloud/server-graphql/databases)
