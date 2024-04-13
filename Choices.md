@@ -1,45 +1,23 @@
-```mermaid
-C4Context
-      title System Context diagram for Internet Banking System
-      Enterprise_Boundary(b0, "BankBoundary0") {
-        Person(customerA, "Banking Customer A", "A customer of the bank, with personal bank accounts.")
-        Person(customerB, "Banking Customer B")
-        Person_Ext(customerC, "Banking Customer C", "desc")
+## CDN
 
-        Person(customerD, "Banking Customer D", "A customer of the bank, <br/> with personal bank accounts.")
+The fastest is Cloudflare. Luckily, it also offers a generous free tier for hosting sites.
 
-        System(SystemAA, "Internet Banking System", "Allows customers to view information about their bank accounts, and make payments.")
 
-        Enterprise_Boundary(b1, "BankBoundary") {
+## Frontend
 
-          SystemDb_Ext(SystemE, "Mainframe Banking System", "Stores all of the core banking information about customers, accounts, transactions, etc.")
+- Hosted on Cloudflare "Pages" because it's convenient. _Alternatives such as Netlify and Vercel are slightly less generous._
+- We are not using Cloudflare's own SQLite database D1 because it would require some effort to set up something solid around it.
+- In the future, we can run Mesh or any other data federation directly on Cloudflare so that data is close to the SSR and SSG workers.
 
-          System_Boundary(b2, "BankBoundary2") {
-            System(SystemA, "Banking System A")
-            System(SystemB, "Banking System B", "A system of the bank, with personal bank accounts. next line.")
-          }
 
-          System_Ext(SystemC, "E-mail system", "The internal Microsoft Exchange e-mail system.")
-          SystemDb(SystemD, "Banking System D Database", "A system of the bank, with personal bank accounts.")
+## App
 
-          Boundary(b3, "BankBoundary3", "boundary") {
-            SystemQueue(SystemF, "Banking System F Queue", "A system of the bank.")
-            SystemQueue_Ext(SystemG, "Banking System G Queue", "A system of the bank, with personal bank accounts.")
-          }
-        }
-      }
+- The most straightforward is elm-pages plus elm-graphQL. It covers frontend (SSR+SSG for highly optimised SPA with hydration) and cloud in a single app, has strong types all the way from data to pixel, very helpful compiler messages, and crucially, it guarantees "if it compiles, it works". _Alternatives: Next, Nuxt, React, Remix, Astro, php, Vue, Ember, Qwik, ........._
 
-      BiRel(customerA, SystemAA, "Uses")
-      BiRel(SystemAA, SystemE, "Uses")
-      Rel(SystemAA, SystemC, "Sends e-mails", "SMTP")
-      Rel(SystemC, customerA, "Sends e-mails to")
 
-      UpdateElementStyle(customerA, $fontColor="red", $bgColor="grey", $borderColor="red")
-      UpdateRelStyle(customerA, SystemAA, $textColor="blue", $lineColor="blue", $offsetX="5")
-      UpdateRelStyle(SystemAA, SystemE, $textColor="blue", $lineColor="blue", $offsetY="-10")
-      UpdateRelStyle(SystemAA, SystemC, $textColor="blue", $lineColor="blue", $offsetY="-40", $offsetX="-50")
-      UpdateRelStyle(SystemC, customerA, $textColor="red", $lineColor="red", $offsetX="-50", $offsetY="20")
+## Backend
 
-      UpdateLayoutConfig($c4ShapeInRow="3", $c4BoundaryInRow="1")
-
-```
+- While it might be possible to just use the D1 (SQLite) file from Cloudflare, we'd have to build all admin functionality ourselves.
+- So instead we should use appwrite. _Alternatives: nhost, supabase._
+- It offers a free PRO tier for open source projects with 15 contributions, and it doesn't silo the data.
+- It also offers by far the nicest admin interface with user and group management and 75.000 users in the free tier, plus services such as email, SMS and password auth, and image scaling.
