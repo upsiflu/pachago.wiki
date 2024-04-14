@@ -11,7 +11,7 @@
 - [x] Prepare an example database hosted on Appwrite
 - [ ] Run the elm-pages GraphQL example on a Cloudflare instance Pages worker
   - [ ] Remove the unnecessary bits from the elm-pages example
-  - [ ] Install elm-graphql and add a minimal working connection to pachago.
+  - [ ] Install elm-graphql and add a minimal working connection to pachago. [[Steps to get elm-graphql working]]
   - [ ] Refer to elm-pages examples while coding. Out of Smoothies (Hasura) | Pokedex (Fauna) | Trails (Hasura), we choose Smoothies.
   - [ ] Make sure the app runs locally
   - [ ] Follow [the Cloudflare Vite documentation](https://developers.cloudflare.com/pages/framework-guides/deploy-a-vite3-project/) to deploy
