@@ -17,7 +17,7 @@ a. `Prisma Schema` <-> `D1` <-> `Prisma` <-> `GraphQL` <-> `em-pages`
 
 b. `dGraph` <-> `GraphQL` <-> `elm-pages`
 
--> IT WORKS! Well, I can launch elm-pages from the github codespace with the graphQL endpoint from dGraph and it populates the types.
+> (b) WORKS! Well, I can launch elm-pages from the github codespace with the graphQL endpoint from dGraph and it populates the types.
 
 **Previous tryout:**
 
