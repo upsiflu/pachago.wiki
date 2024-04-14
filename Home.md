@@ -8,6 +8,16 @@
 
 [[Choices]]
 
+**New tryout**
+
+- No more Appwrite
+- Instead, use 
+
+a. `Prisma Schema` <-> `D1` <-> `Prisma` <-> `GraphQL` <-> `em-pages` 
+b. `dGraph` <-> `GraphQL` <-> `elm-pages`
+
+-> IT WORKS! Well, I can launch elm-pages from the github codespace with the graphQL endpoint from dGraph and it populates the types.
+
 **Previous tryout:**
 
 - [x] Prepare an example database hosted on Appwrite
